@@ -1,16 +1,23 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm Slime6580
 
-<!--
-**Slime6580/Slime6580** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building small tools and services with Python.
 
-Here are some ideas to get you started:
+### Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=python" />
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) 
+
+### Projects
+
+| Repository | Description | Language |
+|---|---|---|
+| [delivery1](https://github.com/Slime6580/delivery1) | Personal notes and small utilities. | - |
+| [delivery](https://github.com/Slime6580/delivery) | Notes collected while building things. | - |
+| [pybo](https://github.com/Slime6580/pybo) | 파이썬 게시판 프로그램 | Python |
+
+<img src="https://github-profile-trophy.vercel.app/?username=Slime6580&theme=gruvbox&no-frame=true&row=1&column=4" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Slime6580&theme=gruvbox&hide_border=true" />
+
